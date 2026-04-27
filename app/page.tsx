@@ -38,8 +38,8 @@ export default function Home() {
       {/* Content */}
       <div className="relative z-10 min-h-screen flex flex-col items-center justify-center px-4 sm:px-6 lg:px-8">
         {/* Main Heading */}
-        <div className="text-center mb-8 max-w-4xl">
-          <h1 className="text-6xl sm:text-7xl lg:text-8xl font-bold tracking-tighter mb-6">
+        <div className="text-center mb-8 max-w-4xl mt-5">
+          <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tighter mb-6">
             <span
               className="inline-block animate-fade-in-up font-mono tracking-widest"
               style={{ animationDelay: "0.2s" }}
